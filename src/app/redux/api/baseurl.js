@@ -118,6 +118,8 @@ export const baseApi = createApi({
     "ReportedAccounts",
     "Users",
     "AdminAnalytics",
+    "AdminTryouts",
+    "AdminTryouts",
   ],
 
   endpoints: () => ({}),
