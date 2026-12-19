@@ -61,7 +61,7 @@ export default function TryoutsPage() {
         setExportError("There are no applicants to export for this filter.");
         return;
       }
-      downloadApplicantsCsv(allApplicants, text(selected.title ?? selected.name, "tryout"), status);
+      downloadApplicantsCsv(allApplicants, text(selected?.title ?? selected?.name, "tryout"), status);
     } catch (error) {
       setExportError(errorText(error));
     } finally {
